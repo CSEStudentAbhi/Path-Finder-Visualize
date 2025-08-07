@@ -54,7 +54,7 @@ A beautiful and interactive web application built with Vite + React that visuali
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/CSEStudentAbhi/Path-Finder-Visualize.git
    cd PathFinder
    ```
 
@@ -151,9 +151,36 @@ This project is open source and available under the [MIT License](LICENSE).
 - Built with modern web technologies
 - Designed for educational purposes
 
+## 🖥️ Live Demo
+
+Check out the live demo: [Pathfinding Visualizer](https://cse-student-abhi.github.io/Path-Finder-Visualize/)
+
+## 📸 Screenshots
+
+![Pathfinding Visualizer Demo](https://via.placeholder.com/800x400/667eea/ffffff?text=Pathfinding+Visualizer+Demo)
+
+## 🚀 Deployment
+
+### GitHub Pages
+This project is configured for GitHub Pages deployment. The live demo is automatically deployed from the main branch.
+
+### Local Development
+```bash
+npm run dev          # Start development server
+npm run build        # Build for production
+npm run preview      # Preview production build
+```
+
 ## 📞 Support
 
 If you have any questions or suggestions, please open an issue on GitHub or contact the maintainers.
+
+## 📊 Project Status
+
+![GitHub last commit](https://img.shields.io/github/last-commit/CSEStudentAbhi/Path-Finder-Visualize)
+![GitHub issues](https://img.shields.io/github/issues/CSEStudentAbhi/Path-Finder-Visualize)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/CSEStudentAbhi/Path-Finder-Visualize)
+![GitHub license](https://img.shields.io/github/license/CSEStudentAbhi/Path-Finder-Visualize)
 
 ---
 
